@@ -9,3 +9,11 @@ Si la plupart des CMS reposent sur un concept de `Page`, le nôtre portera plut�
 1. L'unité de contenu est un bloc réutilisable;
 1. Une page est un ensemble de blocs;
 1. Les collections regroupent des blocs et des pages.
+
+## Organisation
+
+Rencontres virtuelles tous les jeudi à midi (heure de Montréal).
+
+### Rencontres à venir:
+
+- [19 septembre 2019](2019-09-19)
