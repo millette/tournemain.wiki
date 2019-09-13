@@ -4,3 +4,8 @@
 
 > Ici (un wiki) on tentera de s'organiser un peu mieux.
 
+Si la plupart des CMS reposent sur un concept de `Page`, le nôtre portera plutôt sur trois grands concepts:
+
+1. L'unité de contenu est un bloc réutilisable;
+1. Une page est un ensemble de blocs;
+1. Les collections regroupent des blocs et des pages.
