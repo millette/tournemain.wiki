@@ -14,6 +14,10 @@ Si la plupart des CMS reposent sur un concept de `Page`, le nôtre portera plut�
 
 Rencontres virtuelles tous les jeudi à midi (heure de Montréal).
 
+Rendez-vous audio: <https://whereby.com/millette> (whereby.com, anciennement appear.in)
+
+_SVP désactiver le vidéo_
+
 ### Rencontres à venir:
 
 - [19 septembre 2019](2019-09-19)
