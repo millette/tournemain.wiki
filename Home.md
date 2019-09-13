@@ -21,3 +21,7 @@ _SVP désactiver le vidéo_
 ### Rencontres à venir:
 
 - [19 septembre 2019](2019-09-19)
+
+## Choix technologiques
+
+Un peu de tout, voir les [détails](choix-technologiques).
