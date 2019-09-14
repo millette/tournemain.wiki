@@ -25,3 +25,10 @@ _SVP désactiver le vidéo_
 ## Choix technologiques
 
 Un peu de tout, voir les [détails](choix-technologiques).
+
+## Suggestions individuelles
+
+* [Alain](alain)
+* [Marco](marco)
+* [Robin](robin)
+
