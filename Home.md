@@ -28,7 +28,7 @@ Un peu de tout, voir les [détails](choix-technologiques).
 
 ## Suggestions individuelles
 
-* [Alain](alain)
-* [Marco](marco)
-* [Robin](robin)
+* [Alain](Suggestions-de-Alain)
+* [Marco](Suggestions-de-Marco)
+* [Robin](Suggestions-de-Robin)
 
