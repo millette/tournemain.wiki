@@ -1,2 +1,3 @@
 - Postgres / GraphQL / [Hasura](https://hasura.io/)
 - NodeJS / React / [Next.js](https://nextjs.org/)
+- Micro-services (séparer les API du front-end)
