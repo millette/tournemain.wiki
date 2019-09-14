@@ -1,1 +1,1 @@
-_Insert custom footer here_
+> Mirror, mirror, on the wall, who's the fairest of them all?
