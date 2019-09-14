@@ -1,1 +1,1 @@
-*Insert custom footer here*
+_Insert custom footer here_
