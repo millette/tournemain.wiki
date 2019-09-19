@@ -18,7 +18,11 @@ Rendez-vous audio: <https://whereby.com/millette> (whereby.com, anciennement app
 
 On discute aussi (IRC) sur le canal [#tournemain de freenode](https://kiwiirc.com/nextclient/chat.freenode.net:6697/?#tournemain).
 
-### Rencontres à venir:
+### Rencontre à venir
+
+- [26 septembre 2019](2019-09-26)
+
+### Rencontre précédentes
 
 - [19 septembre 2019](2019-09-19)
 
