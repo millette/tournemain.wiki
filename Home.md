@@ -22,7 +22,7 @@ On discute aussi (IRC) sur le canal [#tournemain de freenode](https://kiwiirc.co
 
 - [3 octobre 2019](2019-10-03)
 
-### Rencontre précédentes
+### Rencontres précédentes
 
 - [26 septembre 2019](2019-09-26)
 - [19 septembre 2019](2019-09-19)
