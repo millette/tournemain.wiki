@@ -20,10 +20,11 @@ On discute aussi (IRC) sur le canal [#tournemain de freenode](https://kiwiirc.co
 
 ### Prochaine rencontre
 
-- [26 septembre 2019](2019-09-26)
+- [3 octobre 2019](2019-10-03)
 
 ### Rencontre précédentes
 
+- [26 septembre 2019](2019-09-26)
 - [19 septembre 2019](2019-09-19)
 
 ## Choix technologiques
