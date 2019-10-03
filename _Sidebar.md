@@ -1,2 +1,2 @@
-- Prochaine rencontre: [3 octobre 2019](2019-10-03)
-- Rencontre précédente: [26 septembre 2019](2019-09-26)
+- Prochaine rencontre: [10 octobre 2019](2019-10-10)
+- Rencontre précédente: [3 octobre 2019](2019-10-03)
